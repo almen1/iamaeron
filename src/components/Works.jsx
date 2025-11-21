@@ -51,6 +51,21 @@ const Works = () => {
             },
           }
         )
+
+        // Parallax effect for content
+        const content = project.querySelector('.project-content')
+        if (content) {
+          gsap.to(content, {
+            y: -30,
+            ease: "none",
+            scrollTrigger: {
+              trigger: project,
+              start: "top bottom",
+              end: "bottom top",
+              scrub: true,
+            },
+          })
+        }
       }
     })
 
@@ -118,70 +133,66 @@ const Works = () => {
         </div>
 
         {/* Projects Grid - Full Width */}
-        <div className="w-full flex flex-col items-start justify-start gap-32 md:gap-48">
+        <div className="w-full flex flex-col items-start justify-start gap-60 md:gap-80">
           {/* Project 1 - VocalVibe - Image Left */}
           <div 
             ref={(el) => (projectsRef.current[0] = el)}
             className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center relative"
           >
-            {/* Project Number */}
-            <div className="absolute -top-6 left-0 font-main text-6xl md:text-8xl font-medium" style={{ color: '#ffffff', opacity: 0.05 }}>
-              01
-            </div>
-            
             <div className="w-full aspect-video rounded-lg overflow-hidden relative">
-              {/* Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-pink-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 mix-blend-overlay"></div>
               <img 
                 src={vocalVibeImg} 
                 alt="VocalVibe Project" 
-                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-110"
+                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.02]"
               />
             </div>
             
-            <div className="flex flex-col justify-center space-y-3">
+            <div className="project-content flex flex-col justify-center space-y-3 relative">
+              {/* Project Number */}
+              <div className="absolute -top-1 right-0 md:-top-10 md:left-0 font-main text-7xl md:text-9xl font-medium" style={{ color: '#ffffff', opacity: 0.08 }}>
+                01
+              </div>
+              
               <p className="font-main text-xs md:text-sm font-medium" style={{ color: '#ffffff', opacity: 0.6 }}>
                 React Native • Supabase • NativeWind
               </p>
               <h3 className="font-main text-3xl md:text-4xl font-medium" style={{ color: '#ffffff' }}>
                 VOCALVIBE
               </h3>
-              <p className="font-main text-sm md:text-base leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
-                A mobile application designed to help users build confidence in public speaking through AI-powered speech analysis and personalized coaching sessions.
+              <p className="font-main text-sm md:text-base leading-relaxed md:max-w-[66%]" style={{ color: '#ffffff', opacity: 0.8 }}>
+                A mobile application designed to help users build confidence in public speaking through AI-powered speech analysis through practice sessions and personalized feedback.
               </p>
             </div>
           </div>
           
-          {/* Project 2 - Xceed - Image Right */}
+          {/* Project 2 - Xceed - Image Left */}
           <div 
             ref={(el) => (projectsRef.current[1] = el)}
             className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center relative"
           >
-            {/* Project Number */}
-            <div className="absolute -top-6 right-0 font-main text-6xl md:text-8xl font-medium" style={{ color: '#ffffff', opacity: 0.05 }}>
-              02
+            <div className="w-full aspect-video rounded-lg overflow-hidden relative">
+              <img 
+                src={xceedImg} 
+                alt="Xceed Project" 
+                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.02]"
+              />
             </div>
             
-            <div className="flex flex-col justify-center space-y-3 md:order-1">
+            <div className="project-content flex flex-col justify-center space-y-3 relative">
+              {/* Project Number */}
+              <div className="absolute -top-1 right-0 md:-top-10 md:left-0 font-main text-7xl md:text-9xl font-medium" style={{ color: '#ffffff', opacity: 0.08 }}>
+                02
+              </div>
+              
               <p className="font-main text-xs md:text-sm font-medium" style={{ color: '#ffffff', opacity: 0.6 }}>
-                TanStack Tree & Router • React • Tailwind
+                TanStack Table & Router • React • Tailwind
               </p>
               <h3 className="font-main text-3xl md:text-4xl font-medium" style={{ color: '#ffffff' }}>
                 XCEED
               </h3>
-              <p className="font-main text-sm md:text-base leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+              <p className="font-main text-sm md:text-base leading-relaxed md:max-w-[66%]" style={{ color: '#ffffff', opacity: 0.8 }}>
                 A comprehensive real estate management platform that modernizes Xceed's operations by transforming their spreadsheet-based workflows into an efficient, scalable digital system.
               </p>
-            </div>
-            
-            <div className="w-full aspect-video rounded-lg overflow-hidden relative md:order-2">
-              {/* Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 mix-blend-overlay"></div>
-              <img 
-                src={xceedImg} 
-                alt="Xceed Project" 
-                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-110"
-              />
             </div>
           </div>
           
@@ -190,64 +201,60 @@ const Works = () => {
             ref={(el) => (projectsRef.current[2] = el)}
             className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center relative"
           >
-            {/* Project Number */}
-            <div className="absolute -top-6 left-0 font-main text-6xl md:text-8xl font-medium" style={{ color: '#ffffff', opacity: 0.05 }}>
-              03
-            </div>
-            
             <div className="w-full aspect-video rounded-lg overflow-hidden relative">
-              {/* Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-br from-orange-500/20 to-red-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 mix-blend-overlay"></div>
               <img 
                 src={mambaImg} 
                 alt="Mamba MNL Fitness Project" 
-                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-110"
+                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.02]"
               />
             </div>
             
-            <div className="flex flex-col justify-center space-y-3">
+            <div className="project-content flex flex-col justify-center space-y-3 relative">
+              {/* Project Number */}
+              <div className="absolute -top-1 right-0 md:-top-10 md:left-0 font-main text-7xl md:text-9xl font-medium" style={{ color: '#ffffff', opacity: 0.08 }}>
+                03
+              </div>
+              
               <p className="font-main text-xs md:text-sm font-medium" style={{ color: '#ffffff', opacity: 0.6 }}>
                 .NET • Angular • MariaDB
               </p>
               <h3 className="font-main text-3xl md:text-4xl font-medium" style={{ color: '#ffffff' }}>
                 MAMBA MNL FITNESS
               </h3>
-              <p className="font-main text-sm md:text-base leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+              <p className="font-main text-sm md:text-base leading-relaxed md:max-w-[66%]" style={{ color: '#ffffff', opacity: 0.8 }}>
                 A modern fitness management system that digitizes membership tracking, class scheduling, and payment processing, replacing traditional paper-based workflows with streamlined automation.
               </p>
             </div>
           </div>
           
-          {/* Project 4 - Thomasian Tails - Image Right */}
+          {/* Project 4 - Thomasian Tails - Image Left */}
           <div 
             ref={(el) => (projectsRef.current[3] = el)}
             className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-center relative"
           >
-            {/* Project Number */}
-            <div className="absolute -top-6 right-0 font-main text-6xl md:text-8xl font-medium" style={{ color: '#ffffff', opacity: 0.05 }}>
-              04
+            <div className="w-full aspect-video rounded-lg overflow-hidden relative">
+              <img 
+                src={thomasianTailsImg} 
+                alt="Thomasian Tails Project" 
+                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-[1.02]"
+              />
             </div>
             
-            <div className="flex flex-col justify-center space-y-3 md:order-1">
+            <div className="project-content flex flex-col justify-center space-y-3 relative">
+              {/* Project Number */}
+              <div className="absolute -top-1 right-0 md:-top-10 md:left-0 font-main text-7xl md:text-9xl font-medium" style={{ color: '#ffffff', opacity: 0.08 }}>
+                04
+              </div>
+              
               <p className="font-main text-xs md:text-sm font-medium" style={{ color: '#ffffff', opacity: 0.6 }}>
-                React • TailwindCSS • Interesting
+                React • Tailwind • Framer Motion
               </p>
               <h3 className="font-main text-3xl md:text-4xl font-medium" style={{ color: '#ffffff' }}>
                 THOMASIAN TAILS
               </h3>
-              <p className="font-main text-sm md:text-base leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+              <p className="font-main text-sm md:text-base leading-relaxed md:max-w-[66%]" style={{ color: '#ffffff', opacity: 0.8 }}>
                 A heartwarming adoption platform connecting University of Santo Tomas cats with loving families, featuring detailed profiles and streamlined adoption processes to help these feline friends find their forever homes.
               </p>
-            </div>
-            
-            <div className="w-full aspect-video rounded-lg overflow-hidden relative md:order-2">
-              {/* Gradient Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-br from-green-500/20 to-emerald-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 mix-blend-overlay"></div>
-              <img 
-                src={thomasianTailsImg} 
-                alt="Thomasian Tails Project" 
-                className="w-full h-full object-cover transition-all duration-700 ease-out group-hover:scale-110"
-              />
             </div>
           </div>
         </div>

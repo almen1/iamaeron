@@ -88,8 +88,11 @@ const Navbar = () => {
 
       {/* === RIGHT SIDE (desktop links) === */}
       <div className="hidden md:flex items-end h-auto ml-auto">
-        <button
-          className="desktop-link h-full w-32 sm:w-40 md:w-80 border-l font-main text-xs sm:text-sm transition-all duration-300 group"
+        <a
+          href="https://linkedin.com/in/aeron-almendras"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="desktop-link h-full w-32 sm:w-40 md:w-80 border-l font-main text-xs sm:text-sm transition-all duration-300 group flex items-center justify-center"
           style={{
             borderLeftColor: "var(--color-secondary)",
             color: "var(--color-background)",
@@ -98,10 +101,11 @@ const Navbar = () => {
           onMouseLeave={handleLinkedinLeave}
         >
           <span ref={linkedinRef}>LINKEDIN</span>
-        </button>
+        </a>
 
-        <button
-          className="desktop-link h-full w-32 sm:w-40 md:w-80 border-l font-main text-xs sm:text-sm transition-all duration-300 group"
+        <a
+          href="mailto:aeronalmendras@gmail.com"
+          className="desktop-link h-full w-32 sm:w-40 md:w-80 border-l font-main text-xs sm:text-sm transition-all duration-300 group flex items-center justify-center"
           style={{
             borderLeftColor: "var(--color-secondary)",
             color: "var(--color-background)",
@@ -110,7 +114,7 @@ const Navbar = () => {
           onMouseLeave={handleEmailLeave}
         >
           <span ref={emailRef}>EMAIL</span>
-        </button>
+        </a>
       </div>
 
       {/* === HAMBURGER (mobile only) === */}
