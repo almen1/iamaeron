@@ -1,5 +1,9 @@
 import React, { useEffect, useRef } from 'react'
 import { gsap } from 'gsap'
+import mambaImg from '../assets/works/mamba.jpg'
+import thomasianTailsImg from '../assets/works/thomasian tails.png'
+import vocalVibeImg from '../assets/works/vocalvibe.png'
+import xceedImg from '../assets/works/xceed.png'
 
 const Works = () => {
   const sectionRef = useRef(null)
@@ -85,72 +89,92 @@ const Works = () => {
         </div>
 
         {/* Projects Grid - Full Width */}
-        <div className="w-full flex flex-col items-start justify-start">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 w-full">
-            {/* Project 1 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
+        <div className="w-full flex flex-col items-start justify-start gap-12 md:gap-16">
+          {/* Project 1 - VocalVibe - Image Left */}
+          <div className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center">
+            <div className="w-full aspect-video rounded-sm overflow-hidden">
+              <img 
+                src={vocalVibeImg} 
+                alt="VocalVibe Project" 
+                className="w-full h-full object-cover transition-all duration-300 group-hover:opacity-80 group-hover:scale-105"
+              />
+            </div>
+            <div className="flex flex-col justify-center">
+              <p className="font-main text-xs md:text-sm font-medium mb-2" style={{ color: '#ffffff', opacity: 0.7 }}>
+                React Native • Supabase • NativeWind
               </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
+              <p className="font-main text-2xl md:text-4xl font-medium mb-3" style={{ color: '#ffffff' }}>
+                VOCALVIBE
+              </p>
+              <p className="font-main text-base md:text-lg leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+                Mobile speech coach for confidence building
               </p>
             </div>
-            
-            {/* Project 2 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
+          </div>
+          
+          {/* Project 2 - Xceed - Image Right */}
+          <div className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center">
+            <div className="flex flex-col justify-center md:order-1">
+              <p className="font-main text-xs md:text-sm font-medium mb-2" style={{ color: '#ffffff', opacity: 0.7 }}>
+                TanStack Tree & Router • React • Tailwind
               </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
+              <p className="font-main text-2xl md:text-4xl font-medium mb-3" style={{ color: '#ffffff' }}>
+                XCEED
               </p>
-            </div>
-            
-            {/* Project 3 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
-              </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
+              <p className="font-main text-base md:text-lg leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+                Turning Xceed Real Estate's spreadsheet-based workflow into a digital system
               </p>
             </div>
-            
-            {/* Project 4 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
+            <div className="w-full aspect-video rounded-sm overflow-hidden md:order-2">
+              <img 
+                src={xceedImg} 
+                alt="Xceed Project" 
+                className="w-full h-full object-cover transition-all duration-300 group-hover:opacity-80 group-hover:scale-105"
+              />
+            </div>
+          </div>
+          
+          {/* Project 3 - Mamba MNL Fitness - Image Left */}
+          <div className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center">
+            <div className="w-full aspect-video rounded-sm overflow-hidden">
+              <img 
+                src={mambaImg} 
+                alt="Mamba MNL Fitness Project" 
+                className="w-full h-full object-cover transition-all duration-300 group-hover:opacity-80 group-hover:scale-105"
+              />
+            </div>
+            <div className="flex flex-col justify-center">
+              <p className="font-main text-xs md:text-sm font-medium mb-2" style={{ color: '#ffffff', opacity: 0.7 }}>
+                .NET • Angular • MariaDB
               </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
+              <p className="font-main text-2xl md:text-4xl font-medium mb-3" style={{ color: '#ffffff' }}>
+                MAMBA MNL FITNESS
+              </p>
+              <p className="font-main text-base md:text-lg leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+                Turning paper-based membership management into a digital system
               </p>
             </div>
-            
-            {/* Project 5 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
+          </div>
+          
+          {/* Project 4 - Thomasian Tails - Image Right */}
+          <div className="group cursor-pointer grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center">
+            <div className="flex flex-col justify-center md:order-1">
+              <p className="font-main text-xs md:text-sm font-medium mb-2" style={{ color: '#ffffff', opacity: 0.7 }}>
+                React • TailwindCSS • Interesting
               </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
+              <p className="font-main text-2xl md:text-4xl font-medium mb-3" style={{ color: '#ffffff' }}>
+                THOMASIAN TAILS
+              </p>
+              <p className="font-main text-base md:text-lg leading-relaxed" style={{ color: '#ffffff', opacity: 0.8 }}>
+                Adoption website for cats of UST
               </p>
             </div>
-            
-            {/* Project 6 */}
-            <div className="group cursor-pointer">
-              <div className="w-full aspect-video mb-2 rounded-sm transition-all duration-300 group-hover:opacity-80" style={{ backgroundColor: 'var(--color-secondary)' }}></div>
-              <p className="font-main text-sm font-medium" style={{ color: 'var(--color-secondary)' }}>
-                React • Supabase • TailwindCSS
-              </p>
-              <p className="font-main text-2xl font-medium" style={{ color: 'var(--color-background)' }}>
-                SAMPLE WEBSITE
-              </p>
+            <div className="w-full aspect-video rounded-sm overflow-hidden md:order-2">
+              <img 
+                src={thomasianTailsImg} 
+                alt="Thomasian Tails Project" 
+                className="w-full h-full object-cover transition-all duration-300 group-hover:opacity-80 group-hover:scale-105"
+              />
             </div>
           </div>
         </div>
